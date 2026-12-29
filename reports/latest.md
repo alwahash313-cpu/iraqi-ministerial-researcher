@@ -1,10 +1,10 @@
 # الباحث الوزاري العراقي
 
-تاريخ التحديث: 2026-12-28T13:56:48.623158+00:00
+تاريخ التحديث: 2026-12-29T13:21:53.042318+00:00
 
 المرحلة: الثالث المتوسط العراقي
 
-عدد النتائج المؤرشفة: 5
+عدد النتائج المؤرشفة: 6
 
 ---
 
@@ -35,6 +35,14 @@
 - المنصة: YouTube
 - السنة: غير محددة
 - الرابط: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jSnB5WEYtalFtZnNFWEhLYXdkM0swYnMwV0pjYXhoVkFKMVlieHF3aUN4OGFPWHZSUFpoMUZIODNxV3RpeWJLX25DWHpyaURYenpxZmZTb1p3NFI2?oc=5
+
+### مرشحات الثالث متوسط لمادة الكيمياء حضر غاز الاستلين والمعادلة #مرشحات #وزاري #ثالث_متوسط #كيمياء - YouTube
+
+- النوع: مرشحات
+- المصدر: YouTube
+- المنصة: YouTube
+- السنة: غير محددة
+- الرابط: https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuNkFnRllkdTg3ZjhmUl9jNjBJd1JjWjhMV1R5bEU0c2lac00tU2w1VG1JVnVkVEVCS3p0ZzAxSUhUTi1tQ1VLeUpXR3BxTFhSSHJBNg?oc=5
 
 ### مرشحات كيمياء ثالث متوسط دور ثالث 2024 / مرشحات الكيمياء الثالث متوسط 2024/ مرشحات الثالث متوسط 2024 - YouTube
 

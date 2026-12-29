@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:56:48.622591+00:00",
+  "updated_at": "2026-12-29T13:21:53.041793+00:00",
   "current_year": 2026,
   "country": "العراق",
   "grade": "الثالث المتوسط العراقي",
@@ -24,7 +24,7 @@
     "ملخصات ومراجعة",
     "شرح وحلول"
   ],
-  "total": 5,
+  "total": 6,
   "results": [
     {
       "subject": "الاجتماعيات",
@@ -64,6 +64,20 @@
       "keyword": "مرشحات الثالث متوسط",
       "content_type": "مرشحات",
       "search_group": "مرشحات حديثة",
+      "year": null,
+      "exam_round": null,
+      "is_current_year": false
+    },
+    {
+      "subject": "الكيمياء",
+      "title": "مرشحات الثالث متوسط لمادة الكيمياء حضر غاز الاستلين والمعادلة #مرشحات #وزاري #ثالث_متوسط #كيمياء - YouTube",
+      "source": "YouTube",
+      "platform": "YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuNkFnRllkdTg3ZjhmUl9jNjBJd1JjWjhMV1R5bEU0c2lac00tU2w1VG1JVnVkVEVCS3p0ZzAxSUhUTi1tQ1VLeUpXR3BxTFhSSHJBNg?oc=5",
+      "published_at": "2026-09-20T07:00:00+00:00",
+      "keyword": "مرشحات",
+      "content_type": "مرشحات",
+      "search_group": "مرشحات",
       "year": null,
       "exam_round": null,
       "is_current_year": false
